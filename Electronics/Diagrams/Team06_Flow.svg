@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="574" viewBox="260.0 -80.0 1230.0 574.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="260.0" y="-80.0" width="1230.0" height="574.0" fill="#ffffff"/>
+<ellipse cx="584.5" cy="210.0" rx="40.0" ry="40.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<polygon points="584.5,300.0 657.0,350.0 584.5,400.0 512.0,350.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="760.0" y="414.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="280.0" y="414.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="740.0" y="180.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="525.0" y="50.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="424.5" y="-60.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="620.0" y="-60.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="890.0" y="180.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1040.0" y="181.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1190.0" y="181.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1350.0" y="181.0" width="120.0" height="60.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="760.0" y="10.0" width="130.0" height="90.0" rx="0.0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<path d="M584.5,250.0 L584.5,300.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M624.5,210.0 L740.0,210.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M584.7,170.0 L585.0,110.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M657.0,350.0 L657.0,444.0 L760.0,444.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M512.0,350.0 L512.0,444.0 L400.0,444.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M860.0,210.0 L950.0,210.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M547.3,50.0 L547.3,0.0 L484.5,0.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M620.6,50.0 L620.6,0.0 L680.0,0.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1010.0,210.0 L1010.0,181.0 L1100.0,181.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1160.0,211.0 L1190.0,211.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1310.0,211.0 L1350.0,211.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M825.0,100.0 L825.0,90.0 L650.0,90.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="584.5" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Power ON</text>
+<text x="584.5" y="346.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check the Collection</text>
+<text x="584.5" y="360.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">basket ?</text>
+<text x="820.0" y="440.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Alert User to</text>
+<text x="820.0" y="454.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">clear the bin</text>
+<text x="340.0" y="440.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Inform user of</text>
+<text x="340.0" y="454.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">load</text>
+<text x="800.0" y="206.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Motors set to</text>
+<text x="800.0" y="220.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">zero</text>
+<text x="585.0" y="76.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check Battery</text>
+<text x="585.0" y="90.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Voltage/ Charge</text>
+<text x="484.5" y="-33.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">If Low, then</text>
+<text x="484.5" y="-19.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">alert User</text>
+<text x="680.0" y="-33.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">If High, then no</text>
+<text x="680.0" y="-19.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">action</text>
+<text x="950.0" y="184.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Steer and Drive</text>
+<text x="950.0" y="199.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">manually using</text>
+<text x="950.0" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">external</text>
+<text x="950.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">controller to</text>
+<text x="950.0" y="242.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">garbage.</text>
+<text x="1100.0" y="200.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Pick up garbage</text>
+<text x="1100.0" y="214.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and have it go</text>
+<text x="1100.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">into the basket.</text>
+<text x="1250.0" y="214.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Check Trash Load</text>
+<text x="1410.0" y="200.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Inform User of</text>
+<text x="1410.0" y="214.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Load, if high</text>
+<text x="1410.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">then alert user</text>
+<text x="825.0" y="37.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Happens</text>
+<text x="825.0" y="51.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">continuously.</text>
+<text x="825.0" y="65.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Informing user of</text>
+<text x="825.0" y="80.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">charge.</text>
+<rect x="644.1" y="397.9" width="25.8" height="16" fill="#ffffff"/>
+<text x="657.0" y="409.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Yes</text>
+<rect x="502.4" y="411.1" width="19.2" height="16" fill="#ffffff"/>
+<text x="512.0" y="422.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">No</text>
+</svg>

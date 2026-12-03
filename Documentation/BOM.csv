@@ -1,6 +1,13 @@
 ﻿Name of the Material/Component,Quantity,Reference Link,Additional Note
-,,,
-,,,
-,,,
-,,,
-,,,
+NEO 7M GPS With Compass,1,https://robu.in/product/ublox-neo-7m-gps-compass/,GPS tracking
+LoRa Transceiver (SX1278 433MHz),2,https://robokits.co.in/wireless-solutions/wireless-automation/433mhz-lora-sx1278-long-range-rf-wireless-module,Transmitting and receiving data between microcontrollers
+BO motors (2 pcs),1,https://robocraze.com/products/300-rpm-dual-shaft-bo-motor-wheel-2-pcs,Propels the boat
+Motor driver (TB6612FNG),1,https://robocraze.com/products/7semi-tb6612fng-motor-driver-breakout-board,Controls motors
+Battery voltage sensor,1,https://store.electrobot.co.in/product/aa118,Checks battery voltage
+ESP32,2,,Controls the device and the remote (team already has 4)
+Mini Epoxy Solar Panel 70x70 mm,6,https://robocraze.com/products/mini-epoxy-solar-panel-70x70-mm,Charges the battery over a long period
+Pro-Range 18650 7.4V 2500mAh 2S1P Li-ion Battery Pack,1,https://robu.in/product/pro-range-18650-li-ion-2500mah-7-4v-2s1p-protected-battery-pack-3c/,Primary power supply
+LM2596 DC-DC Buck Converter,1,https://robocraze.com/products/lm2596-dc-dc-buck-module,Steps battery voltage down to 5V for the ESP32
+Battery charger,1,,
+4in (110 mm) PVC pipe + foam (floaters),2,,Floating of the machine
+4in PVC end caps,4,,
