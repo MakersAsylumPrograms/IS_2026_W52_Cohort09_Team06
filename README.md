@@ -1,5 +1,5 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 06
+## 2026 Week 52 Cohort 09 Team 06
 ## Riversweep V2.0
 
 ### Problem Statement
@@ -10,7 +10,6 @@ Floating plastic and waste pile up in rivers, village ponds and ghats, especiall
 
 RiverSweep floats on two PVC hulls. As it moves, a V-shaped funnel at the front guides floating trash into a removable basket between them. It can be steered by long-range radio, or it can sweep an area by itself using GPS and come back when the basket is full or the battery is low. Tied in a current with the motors off, it works as a trash trap that uses no power.
 
-Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
 ## License
