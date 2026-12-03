@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="flow" name="Flow Diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zSSMw4yARfXVxpYlIolT-1" edge="1" parent="1" source="lhpyWOVJEEQjZIKsFDfa-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lhpyWOVJEEQjZIKsFDfa-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-4" edge="1" parent="1" source="lhpyWOVJEEQjZIKsFDfa-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zSSMw4yARfXVxpYlIolT-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-6" edge="1" parent="1" source="lhpyWOVJEEQjZIKsFDfa-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zSSMw4yARfXVxpYlIolT-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lhpyWOVJEEQjZIKsFDfa-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Power ON" vertex="1">
+          <mxGeometry height="80" width="80" x="544.5" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="lhpyWOVJEEQjZIKsFDfa-7" edge="1" parent="1" source="lhpyWOVJEEQjZIKsFDfa-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lhpyWOVJEEQjZIKsFDfa-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lhpyWOVJEEQjZIKsFDfa-8" connectable="0" parent="lhpyWOVJEEQjZIKsFDfa-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.4057" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lhpyWOVJEEQjZIKsFDfa-10" edge="1" parent="1" source="lhpyWOVJEEQjZIKsFDfa-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lhpyWOVJEEQjZIKsFDfa-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lhpyWOVJEEQjZIKsFDfa-11" connectable="0" parent="lhpyWOVJEEQjZIKsFDfa-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.2652" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lhpyWOVJEEQjZIKsFDfa-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Check the Collection basket ?" vertex="1">
+          <mxGeometry height="100" width="145" x="512" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="lhpyWOVJEEQjZIKsFDfa-6" parent="1" style="whiteSpace=wrap;html=1;" value="Alert User to clear the bin" vertex="1">
+          <mxGeometry height="60" width="120" x="760" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="lhpyWOVJEEQjZIKsFDfa-9" parent="1" style="whiteSpace=wrap;html=1;" value="Inform user of load" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-14" edge="1" parent="1" source="zSSMw4yARfXVxpYlIolT-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zSSMw4yARfXVxpYlIolT-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Motors set to zero" vertex="1">
+          <mxGeometry height="60" width="120" x="740" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-9" edge="1" parent="1" source="zSSMw4yARfXVxpYlIolT-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zSSMw4yARfXVxpYlIolT-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-10" edge="1" parent="1" source="zSSMw4yARfXVxpYlIolT-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zSSMw4yARfXVxpYlIolT-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Check Battery Voltage/ Charge" vertex="1">
+          <mxGeometry height="60" width="120" x="525" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="If Low, then alert User" vertex="1">
+          <mxGeometry height="60" width="120" x="424.5" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="If High, then no action" vertex="1">
+          <mxGeometry height="60" width="120" x="620" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-16" edge="1" parent="1" source="zSSMw4yARfXVxpYlIolT-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zSSMw4yARfXVxpYlIolT-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Steer and Drive manually using external controller to garbage." vertex="1">
+          <mxGeometry height="60" width="120" x="890" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-18" edge="1" parent="1" source="zSSMw4yARfXVxpYlIolT-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zSSMw4yARfXVxpYlIolT-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Pick up garbage and have it go into the basket.&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="1040" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-21" edge="1" parent="1" source="zSSMw4yARfXVxpYlIolT-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zSSMw4yARfXVxpYlIolT-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Check Trash Load" vertex="1">
+          <mxGeometry height="60" width="120" x="1190" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Inform User of Load, if high then alert user" vertex="1">
+          <mxGeometry height="60" width="120" x="1350" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-23" edge="1" parent="1" source="zSSMw4yARfXVxpYlIolT-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zSSMw4yARfXVxpYlIolT-22" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;" value="Happens continuously. Informing user of charge." vertex="1">
+          <mxGeometry height="90" width="130" x="760" y="10" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
