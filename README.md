@@ -35,5 +35,5 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 * [Anool](https://github.com/Anool)
 * [Aryaman Shirodkar](https://github.com/shirodkararyaman10-dev)
 * [Hridika Gupta](https://github.com/Hridika-G)
-* Kuldeep Kiran Bachhavpatil
+* [Kuldeep Kiran Bachhavpatil](https://github.com/KuldeepBachhav)
 * [Sharath Varma](https://github.com/shvarma1207)
